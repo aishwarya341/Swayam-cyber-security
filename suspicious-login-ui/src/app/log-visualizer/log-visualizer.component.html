@@ -1,0 +1,16 @@
+<div *ngIf="results" class="results-container">
+  <div class="chart-section">
+    <h3>Failed Login Attempts Per IP</h3>
+    <canvas baseChart [data]="barChartData" [type]="'bar'"></canvas>
+  </div>
+
+  <div class="chart-section">
+    <h3>Suspicious Login Distribution (Pie)</h3>
+    <canvas baseChart [data]="pieChartData" [type]="'pie'"></canvas>
+  </div>
+
+  <div class="chart-section">
+    <h3>Suspicious Login Distribution (Bar)</h3>
+    <canvas baseChart [data]="pieChartData" [type]="'bar'"></canvas>
+  </div>
+</div>

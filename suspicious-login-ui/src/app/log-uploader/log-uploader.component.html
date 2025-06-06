@@ -1,0 +1,5 @@
+
+<input type="file" (change)="onFileChange($event)" />
+  <button (click)="analyze()">Analyze Logs</button>
+<!-- <pre>{{ results | json }}</pre> -->
+<app-log-visualizer [results]="results"></app-log-visualizer>
